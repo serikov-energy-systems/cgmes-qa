@@ -1,0 +1,3 @@
+reference,n_reference,n_compared,dv_mean_pu,dv_p95_pu,dv_max_pu,da_mean_deg,da_max_deg,da_mod30_max_deg,share_within_0_01pu
+SV of ENTSO-E assembled model,16,16,0.0138394,0.0389574,0.0410957,0.713226,3.28997,3.28997,0.625
+SV of NL individual model,10,10,0.0177677,0.0398127,0.0410957,0.16494,0.590336,0.590336,0.6

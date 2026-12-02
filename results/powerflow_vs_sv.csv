@@ -1,0 +1,12 @@
+case,import,buses,solved,n_reference,n_compared,dv_mean_pu,dv_p95_pu,dv_max_pu,da_mean_deg,da_max_deg,da_mod30_max_deg,share_within_0_01pu
+MicroGrid BE,as imported,12,no,,,,,,,,,
+MicroGrid BE,with repairs,12,"nr, init=results",11,11,0.0293596,0.0728874,0.0729348,1.05585,1.8407,1.8407,0.272727
+MicroGrid NL,as imported,11,"nr, init=results",10,10,8.99045e-05,0.000119691,0.000119931,0.00156877,0.014297,0.014297,1
+MicroGrid assembled,as imported,17,"nr, init=results",16,16,0.0138394,0.0389574,0.0410957,0.713226,3.28997,3.28997,0.625
+MiniGrid bus-branch,as imported,13,no,,,,,,,,,
+MiniGrid bus-branch,with repairs,13,"nr, init=results",11,11,0.000449271,0.00101931,0.00113056,54.5464,150,0.0107042,1
+MiniGrid node-breaker,as imported,103,no,,,,,,,,,
+MiniGrid node-breaker,with repairs,103,"nr, init=results",101,101,0.000439011,0.000908059,0.00113056,23.7629,150,0.0109683,1
+SmallGrid bus-branch,as imported,118,"nr, init=results",118,118,2.71573e-05,0.000130728,0.000144528,0.00202304,0.00548715,0.00548715,1
+SmallGrid node-breaker,as imported,1225,"nr, init=results",1225,1225,2.5414e-05,0.000134886,0.000144528,0.00187465,0.00554987,0.00554987,1
+RealGrid,as imported,7359,"nr, init=results",7151,7145,0.000812392,0.00317995,0.00977366,0.109934,7.52815,7.52815,1

@@ -1,0 +1,7 @@
+data/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# derived from the ENTSO-E test models; regenerate with scripts/run_all.py
+results/merged_SV.xml
+results/run_log.txt

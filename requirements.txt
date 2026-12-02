@@ -1,0 +1,7 @@
+pandapower==3.5.6
+lxml
+numpy
+pandas
+matplotlib
+pytest
+ruff

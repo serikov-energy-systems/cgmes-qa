@@ -1,0 +1,14 @@
+{
+  "problems_before_merge": [],
+  "shared_ids": 32,
+  "boundary_injections_opened": 10,
+  "solved": "nr, init=results",
+  "losses_mw": 67.61163939103119,
+  "sv_written": {
+    "SvVoltage": 16,
+    "SvPowerFlow": 14
+  },
+  "reread_max_voltage_error_kv": 4.783470330949058e-07,
+  "references_not_found_in_inputs": 0,
+  "header_dependencies_not_found": 0
+}

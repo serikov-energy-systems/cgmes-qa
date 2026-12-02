@@ -1,0 +1,10 @@
+case,objects,files,errors,warnings
+MicroGrid BE,671,9,0,5
+MicroGrid NL,573,9,0,2
+MicroGrid assembled,1191,14,0,7
+MiniGrid bus-branch,446,7,0,0
+MiniGrid node-breaker,1954,7,0,0
+SmallGrid bus-branch,5883,8,0,1
+SmallGrid node-breaker,24704,8,0,1
+RealGrid,152388,4,0,68
+MicroGrid with errors,1040,14,223,30

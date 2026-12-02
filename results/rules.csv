@@ -1,0 +1,28 @@
+rule,severity,description
+header_dependency,error,Every Model.DependentOn points to a model that is part of the delivery.
+duplicate_id,warning,An rdf:ID is declared in one file only; other profiles use rdf:about.
+reference_syntax,error,A local rdf:resource starts with '#' (or is a urn).
+dangling_reference,error,Every reference resolves to an object (checked when the boundary set is loaded).
+class_mismatch,error,A profile that adds to an object (rdf:about) uses the class it was declared with.
+id_format,warning,rdf:ID starts with '_' and contains no spaces.
+namespace_consistency,warning,One property name is used with one XML namespace in a delivery.
+name_length,warning,"IdentifiedObject.name at most 32 characters, shortName at most 12."
+required_attribute,error,Attributes that a load flow or the exchange needs are present.
+equipment_container,warning,A load belongs to an equipment container.
+terminal_connected_flag,error,With a SSH profile every terminal states whether it is connected.
+base_voltage,error,"Voltage levels, topological nodes and transformer ends have a base voltage."
+terminal_count,error,Equipment has the number of terminals its class needs.
+terminal_topology,error,With a topology profile every connected terminal sits on a topological node.
+generating_unit_container,warning,"A generating unit belongs to a substation, not to a voltage level."
+value_domain,error,Booleans and unit multipliers have an allowed value.
+operational_limit_type,warning,An operational limit type states its kind (limitType or kind).
+angle_reference,error,Every topological island names its angle reference node.
+line_end_voltages,warning,Both nodes of a line have the same base voltage.
+line_voltage_levels,error,Both ends of a line have the same nominal voltage as the line (within 10%).
+line_impedance,warning,Line impedance is positive and x/r is plausible.
+transformer_rated_voltage,warning,Rated voltage of a transformer end is within 20% of its base voltage.
+tap_range,error,"Tap positions (SSH, SV) lie between lowStep and highStep."
+shunt_sections,error,"Switched shunt sections (SSH, SV) do not exceed the maximum."
+voltage_range,warning,Solved voltages stay within 0.85 to 1.15 of nominal (energised nodes).
+sv_ssh_consistency,warning,Solved flow of loads and equivalent injections equals the SSH set point (1 MW/Mvar).
+sv_flow_missing,warning,A solved model gives a power flow for every connected shunt compensator.

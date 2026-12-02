@@ -1,0 +1,27 @@
+documented_issue,class,documented,found,rule
+DiagramObject name missing,DiagramObject,194,194,required_attribute
+TopologicalIsland angle reference missing,TopologicalIsland,1,1,angle_reference
+rdf:ID not a valid name,EnergyConsumer,1,1,id_format
+EnergyConsumer.p missing,EnergyConsumer,1,1,required_attribute
+EnergyConsumer.q missing,EnergyConsumer,1,1,required_attribute
+EnergyConsumer without container,EnergyConsumer,1,1,equipment_container
+EnergyConsumer name missing,EnergyConsumer,1,1,required_attribute
+EquivalentInjection.p/q missing (misspelled class),EquivalentInjection,1,1,class_mismatch
+GeneratingUnit name missing,GeneratingUnit,1,1,required_attribute
+OperationalLimitType.limitType wrong or missing,OperationalLimitType,1,1,namespace_consistency
+referencePriority missing,SynchronousMachine,4,4,required_attribute
+TopologicalNode without base voltage,TopologicalNode,1,1,base_voltage
+RegulatingControl.discrete invalid,RegulatingControl,1,1,value_domain
+GeneratingUnit in wrong container,GeneratingUnit,5,5,generating_unit_container
+unit multiplier invalid,TapChangerControl,1,1,value_domain
+shortName too long,EnergyConsumer,1,1,name_length
+Substation name too long,Substation,1,1,name_length
+Terminal.connected missing,Terminal,1,1,terminal_connected_flag
+EnergyConsumer without base voltage,EnergyConsumer,1,1,base_voltage
+EquivalentInjection without base voltage,EquivalentInjection,10,10,base_voltage
+SV shunt sections above maximum,SvShuntCompensatorSections,1,1,shunt_sections
+SV tap step above maximum,SvTapStep,1,1,tap_range
+SvPowerFlow missing for shunt,LinearShuntCompensator,3,3,sv_flow_missing
+EnergyConsumer without terminal,EnergyConsumer,1,1,terminal_count
+line ends on different base voltages,ACLineSegment,5,5,line_end_voltages
+transformer rated voltage differs,PowerTransformerEnd,2,0,transformer_rated_voltage

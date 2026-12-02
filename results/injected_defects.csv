@@ -1,0 +1,17 @@
+case,defect,rule,injected,detected
+SmallGrid bus-branch,load p missing,required_attribute,20,20
+SmallGrid bus-branch,base voltage reference broken,dangling_reference,20,20
+SmallGrid bus-branch,terminal without node,terminal_topology,20,20
+SmallGrid bus-branch,line end on wrong voltage,line_voltage_levels,20,20
+SmallGrid bus-branch,tap position out of range,tap_range,20,20
+SmallGrid bus-branch,negative reactance,line_impedance,20,20
+SmallGrid bus-branch,invalid boolean,value_domain,20,20
+SmallGrid bus-branch,SSH load changed by 10 MW,sv_ssh_consistency,20,20
+MicroGrid assembled,load p missing,required_attribute,20,20
+MicroGrid assembled,base voltage reference broken,dangling_reference,20,20
+MicroGrid assembled,terminal without node,terminal_topology,20,20
+MicroGrid assembled,line end on wrong voltage,line_voltage_levels,20,20
+MicroGrid assembled,tap position out of range,tap_range,20,20
+MicroGrid assembled,negative reactance,line_impedance,20,20
+MicroGrid assembled,invalid boolean,value_domain,20,20
+MicroGrid assembled,SSH load changed by 10 MW,sv_ssh_consistency,20,18

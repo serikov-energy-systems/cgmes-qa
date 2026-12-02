@@ -1,0 +1,9 @@
+set,objects,errors,warnings,top_rules
+FullGrid-Merged,1025,0,6,line_end_voltages 5; sv_ssh_consistency 1
+MicroGrid-BaseCase-Merged,965,0,7,line_end_voltages 5; sv_ssh_consistency 2
+MicroGrid-Type1-Merged,1961,0,7,line_end_voltages 5; sv_ssh_consistency 2
+MicroGrid-Type2-Merged,2637,0,7,line_end_voltages 5; sv_ssh_consistency 2
+MiniGrid-Merged,1996,0,0,
+RealGrid-Merged,188547,0,63,line_impedance 59; voltage_range 4
+SmallGrid-Merged,28599,0,1,line_impedance 1
+Svedala-Merged,12485,1,27,sv_flow_missing 27; dangling_reference 1

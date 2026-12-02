@@ -1,0 +1,28 @@
+case,rule,findings
+MicroGrid BE,line_end_voltages,5
+MicroGrid NL,sv_ssh_consistency,2
+MicroGrid assembled,line_end_voltages,5
+MicroGrid assembled,sv_ssh_consistency,2
+SmallGrid bus-branch,line_impedance,1
+SmallGrid node-breaker,line_impedance,1
+RealGrid,line_impedance,59
+RealGrid,transformer_rated_voltage,5
+RealGrid,voltage_range,4
+MicroGrid with errors,angle_reference,1
+MicroGrid with errors,base_voltage,12
+MicroGrid with errors,class_mismatch,1
+MicroGrid with errors,equipment_container,1
+MicroGrid with errors,generating_unit_container,5
+MicroGrid with errors,id_format,1
+MicroGrid with errors,line_end_voltages,5
+MicroGrid with errors,name_length,2
+MicroGrid with errors,namespace_consistency,2
+MicroGrid with errors,reference_syntax,1
+MicroGrid with errors,required_attribute,202
+MicroGrid with errors,shunt_sections,1
+MicroGrid with errors,sv_flow_missing,3
+MicroGrid with errors,sv_ssh_consistency,11
+MicroGrid with errors,tap_range,1
+MicroGrid with errors,terminal_connected_flag,1
+MicroGrid with errors,terminal_count,1
+MicroGrid with errors,value_domain,2

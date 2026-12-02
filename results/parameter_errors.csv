@@ -1,0 +1,4 @@
+reactance_factor,lines,not_converged,seen_dv_over_0_002pu,seen_angle_over_0_1deg,seen_by_either
+1.1,176,0,1,59,59
+1.5,176,0,66,139,146
+2,176,0,105,157,167

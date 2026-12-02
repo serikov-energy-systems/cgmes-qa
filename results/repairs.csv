@@ -1,0 +1,12 @@
+case,repair
+MicroGrid BE,no reference machine: BE-G1 used as slack
+MiniGrid bus-branch,motor M3: sign set to SSH p=5 MW
+MiniGrid bus-branch,motor M2a: sign set to SSH p=2 MW
+MiniGrid bus-branch,motor M2b: sign set to SSH p=2 MW
+MiniGrid bus-branch,"trafo3w T4: mv star branch -0.0000 %, vk_mv +0.1"
+MiniGrid bus-branch,"trafo3w T3: mv star branch 0.0000 %, vk_mv +0.1"
+MiniGrid node-breaker,motor M3: sign set to SSH p=5 MW
+MiniGrid node-breaker,motor M2a: sign set to SSH p=2 MW
+MiniGrid node-breaker,motor M2b: sign set to SSH p=2 MW
+MiniGrid node-breaker,"trafo3w T4: mv star branch -0.0000 %, vk_mv +0.1"
+MiniGrid node-breaker,"trafo3w T3: mv star branch 0.0000 %, vk_mv +0.1"
